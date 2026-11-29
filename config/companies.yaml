@@ -1,0 +1,41 @@
+# Target companies and ATS feed configuration for job_agent.
+# Supported sources: greenhouse, lever, ashby, playwright
+
+settings:
+  min_match_score: 70
+  max_applications_per_run: 5
+  remote_only: false
+  preferred_locations:
+    - "Remote"
+    - "San Francisco, CA"
+    - "New York, NY"
+  target_roles:
+    - "Sr Software Engineer"
+    - "LeadBackend Engineer"
+    - "AI Engineer"
+    - "Full Stack Engineer"
+  exclude_keywords:
+    -"Frontend"
+    - "Intern"
+
+companies:
+  - name: "Example Greenhouse Co"
+    source: "greenhouse"
+    board_token: "example-greenhouse-board"
+    enabled: true
+
+  - name: "Example Lever Co"
+    source: "lever"
+    board_token: "example-lever-company"
+    enabled: true
+
+  - name: "Example Ashby Co"
+    source: "ashby"
+    board_token: "example-ashby-board"
+    enabled: true
+
+  # Optional browser fallback for career pages without a public JSON feed
+  - name: "Example Custom Careers"
+    source: "playwright"
+    careers_url: "https://example.com/careers"
+    enabled: false
