@@ -89,3 +89,6 @@ curl -X POST "http://127.0.0.1:8000/pipeline/upload" \
 
 <img width="1469" height="798" alt="Screenshot 2026-11-29 at 7 33 25 PM" src="https://github.com/user-attachments/assets/16e457fd-ea33-44a9-918e-0c95513de75c" />
 
+<img width="1134" height="460" alt="Screenshot 2026-11-29 at 7 38 49 PM" src="https://github.com/user-attachments/assets/14e7b7cb-0229-49a0-81a8-302d7529278d" />
+
+
