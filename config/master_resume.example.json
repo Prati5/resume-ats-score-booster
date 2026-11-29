@@ -1,0 +1,64 @@
+{
+  "candidate": {
+    "first_name": "Alex",
+    "last_name": "Morgan",
+    "email": "alex.morgan@example.com",
+    "phone": "+1-555-010-2030",
+    "location": "San Francisco, CA",
+    "linkedin_url": "https://www.linkedin.com/in/alex-morgan-example",
+    "github_url": "https://github.com/alex-morgan-example",
+    "portfolio_url": "https://alexmorgan.example.dev",
+    "work_authorization": "Authorized to work in the United States",
+    "requires_sponsorship": false
+  },
+  "summary": "Backend and AI systems engineer with 4+ years of experience building scalable Python APIs, LLM workflows, and data pipelines.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "SQLite",
+    "Docker",
+    "AWS",
+    "LangGraph",
+    "Playwright",
+    "Pytest"
+  ],
+  "experience": [
+    {
+      "company": "Acme Cloud Systems",
+      "title": "Software Engineer",
+      "location": "Remote",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "highlights": [
+        "Built asynchronous FastAPI microservices handling 10k+ requests/minute with 99.95% uptime.",
+        "Designed LLM-assisted document extraction pipelines reducing manual review time by 60%.",
+        "Implemented automated integration test suites in pytest with CI/CD enforcement."
+      ]
+    },
+    {
+      "company": "Northstar Data",
+      "title": "Junior Backend Engineer",
+      "location": "New York, NY",
+      "start_date": "2020-07",
+      "end_date": "2022-04",
+      "highlights": [
+        "Developed ETL ingestion jobs in Python and SQLAlchemy processing 2M+ daily records.",
+        "Optimized PostgreSQL queries and indexing, cutting p95 API latency by 40%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.S. in Computer Science",
+      "graduation_year": 2020
+    }
+  ],
+  "screening_defaults": {
+    "years_of_experience": "4",
+    "salary_expectation": "Negotiable",
+    "notice_period": "2 weeks",
+    "willing_to_relocate": "No, seeking remote or SF Bay Area"
+  }
+}

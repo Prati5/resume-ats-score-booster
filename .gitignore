@@ -159,6 +159,17 @@ venv.bak/
 
 # Local database
 ats_apps.db
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Sensitive user config & generated artifacts
+config/master_resume.json
+config/*.local.yaml
+generated_resumes/
+outputs/
 
 # Spyder project settings
 .spyderproject
@@ -202,7 +213,7 @@ cython_debug/
 #   that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
 #   and can be added to the global gitignore or merged into this file. However, if you prefer, 
 #   you could uncomment the following to ignore the entire vscode folder
-# .vscode/
+.vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 

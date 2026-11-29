@@ -1,15 +1,15 @@
 import json
 from typing import Any
 
-import google.generativeai as genai
+import google.genai as genai
 
 from config.settings import settings
 
 
-def configure_genai() -> None:
+def configure_genai() -> genai.Client:
     if not settings.gemini_api_key:
         raise ValueError("GEMINI_API_KEY is not set")
-    genai.configure(api_key=settings.gemini_api_key)
+    return genai.Client(api_key=settings.gemini_api_key)
 
 
 def _safe_fallback_analysis() -> dict:
@@ -67,12 +67,11 @@ def analyze_resume(text: str) -> dict:
         return _safe_fallback_analysis()
 
     try:
-        configure_genai()
+        client = configure_genai()
     except ValueError:
         return _safe_fallback_analysis()
 
     try:
-        model = genai.GenerativeModel(settings.model_name)
         prompt = f"""
 You are an ATS resume analyzer.
 Safety rules:
@@ -87,9 +86,10 @@ Safety rules:
 Resume text:
 {text[:20000]}
 """
-        response = model.generate_content(
-            prompt,
-            generation_config={"response_mime_type": "application/json"},
+        response = client.models.generate_content(
+            model=settings.model_name,
+            contents=prompt,
+            config={"response_mime_type": "application/json"},
         )
         raw_text = getattr(response, "text", "") or ""
         if not raw_text:
